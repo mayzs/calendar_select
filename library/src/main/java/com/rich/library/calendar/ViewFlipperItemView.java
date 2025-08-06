@@ -7,7 +7,6 @@ import static com.rich.library.calendar.CalendarViewFlipper.MODE_WEEK;
 
 import android.content.Context;
 import android.graphics.Color;
-import android.support.annotation.Nullable;
 import android.util.AttributeSet;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -15,6 +14,9 @@ import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
+
+import androidx.annotation.Nullable;
+
 import com.rich.library.DayTimeEntity;
 import java.text.SimpleDateFormat;
 import java.util.Calendar;
